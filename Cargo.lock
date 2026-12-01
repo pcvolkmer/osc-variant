@@ -58,7 +58,7 @@ checksum = "87a0cf66fd1eb2fb7b822cb78370d82303750809bc6ba855f3f58e517d3238db"
 
 [[package]]
 name = "bundles"
-version = "0.13.3"
+version = "0.13.4"
 dependencies = [
  "base16ct",
  "dirs",
@@ -268,7 +268,7 @@ checksum = "ac6b926516df9c60bfa16e107b21086399f8285a44ca9711344b9e553c5146e2"
 
 [[package]]
 name = "deob"
-version = "0.13.3"
+version = "0.13.4"
 dependencies = [
  "cc",
 ]
@@ -694,7 +694,7 @@ checksum = "cf8baf1c55e62ffcace7a9f06f4bd9cd3f0c4beb022d3b367256b91b87513d98"
 
 [[package]]
 name = "model"
-version = "0.13.3"
+version = "0.13.4"
 dependencies = [
  "quick-xml",
  "serde",
@@ -749,7 +749,7 @@ checksum = "04744f49eae99ab78e0d5c0b603ab218f515ea8cfe5a456d7629ad883a3b6e7d"
 
 [[package]]
 name = "osc-variant"
-version = "0.13.3"
+version = "0.13.4"
 dependencies = [
  "base16ct",
  "bundles",
